@@ -28,3 +28,4 @@ while(alive) {
 
 ## 🧠
 > Stay low. Keep coding.
+![snake](https://github.com/tuilachis/tuilachis/blob/output/github-contribution-grid-snake.svg)
