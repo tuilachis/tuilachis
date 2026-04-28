@@ -1,16 +1,30 @@
-## Hi there 👋
+# Chi Minh 👨‍💻
 
-<!--
-**tuilachis/tuilachis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```c
+while(alive) {
+    code();
+    learn();
+    repeat();
+}
+```
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ⚡ About
+- C / Data Structures  
+- Focus: Algorithms  
+- Build every day  
+
+---
+
+## 📊 Stats
+![stats](https://github-readme-stats.vercel.app/api?username=tuilachis&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000)
+
+![streak](https://streak-stats.demolab.com?user=tuilachis&theme=tokyonight&hide_border=true&background=00000000)
+
+![langs](https://github-readme-stats.vercel.app/api/top-langs/?username=tuilachis&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000)
+
+---
+
+## 🧠
+> Stay low. Keep coding.
